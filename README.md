@@ -5,7 +5,7 @@
 Действительно ли в Лондоне за 2024 год было больше дождливых дней, чем в Париже?
 
 ## Источник данных
-Open-Meteo Historical Weather API (https://archive-api.open-meteo.com/v1/archive).
+Open-Meteo Historical Weather API (https://archive-api.open-meteo.com/v1/archive?latitude=51.5074,48.8566&longitude=-0.1278,2.3522&start_date=2024-01-01&end_date=2024-12-31&daily=precipitation_sum&timezone=Europe/London).
 Тип: Открытое REST API, не требует ключей и авторизации.
 
 ## Описание полей
@@ -19,3 +19,6 @@ Open-Meteo Historical Weather API (https://archive-api.open-meteo.com/v1/archive
 
 ## Ограничения
 Срез содержит только 10 дней из 366. Данные являются реанализом (модельными), а не прямыми измерениями с метеостанций. Полный анализ будет в следующих ДЗ.
+
+## Использование ИИ
+ИИ использовался в ходе подбора темы
